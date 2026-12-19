@@ -1,0 +1,7 @@
+<RunSettings>
+  <NUnit>
+    <DumpXmlTestDiscovery>true</DumpXmlTestDiscovery>
+    <DumpXmlTestResults>true</DumpXmlTestResults>
+    <UseHierarchyProperty>true</UseHierarchyProperty>
+  </NUnit>
+</RunSettings>

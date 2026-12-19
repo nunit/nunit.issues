@@ -1,0 +1,7 @@
+Project: Issue5665 [Not Run] (3)
+  Namespace: Issue5665 [Not Run] (3)
+    Class: Tests [Not Run] (3)
+      Test Group: WorksWithCollectionsOfSameTypes [Not Run] (2)
+        WorksWithCollectionsOfSameTypes<HashSet`1>(System.Collections.Generic.HashSet`1[System.String],System.Collections.Generic.HashSet`1[System.String]) [Not Run]
+        WorksWithCollectionsOfSameTypes<ImmutableDictionary`2>(System.Collections.Immutable.ImmutableDictionary`2[System.Int32,System.Int32],System.Collections.Immutable.ImmutableDictionary`2[System.Int32,System.Int32]) [Not Run]
+      WorksWithCollectionsOfSameTypes<Tuple`2[]>([(1, System.Object)],[(1, System.Object)]) [Not Run]

@@ -1,0 +1,7 @@
+Project: Issue5665 [Passed] (3)
+  Namespace: Issue5665 [Passed] (3)
+    Class: Tests [Passed] (3)
+      Test Group: WorksWithCollectionsOfSameTypes [Passed] (2)
+        WorksWithCollectionsOfSameTypes<HashSet`1>(System.Collections.Generic.HashSet`1[System.String],System.Collections.Generic.HashSet`1[System.String]) [Passed]
+        WorksWithCollectionsOfSameTypes<ImmutableDictionary`2>(System.Collections.Immutable.ImmutableDictionary`2[System.Int32,System.Int32],System.Collections.Immutable.ImmutableDictionary`2[System.Int32,System.Int32]) [Passed]
+      WorksWithCollectionsOfSameTypes<Tuple`2[]>([(1, System.Object)],[(1, System.Object)]) [Passed]

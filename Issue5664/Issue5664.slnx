@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StopDriver/StopDriver.csproj" />
+  <Project Path="StopRepro/StopRepro.csproj" />
+  <Project Path="StopRepro.NoAttributes/StopRepro.NoAttributes.csproj" />
+  <Project Path="StopRepro.NonParallelizable/StopRepro.NonParallelizable.csproj" />
+</Solution>

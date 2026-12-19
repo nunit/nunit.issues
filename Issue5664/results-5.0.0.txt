@@ -1,0 +1,101 @@
+Warning: [15:03:45.988] EngineLog: NUnitEngineAdapter.StopRun() - run did not end within 5s, forcing stop
+Warning: [15:03:46.021] EngineLog: NUnitEngineAdapter.StopRun(True) exception: NUnit.Engine.NUnitEngineException: An exception occurred in the driver while stopping the run.
+ ---> System.NotSupportedException: This framework supports cooperative stop only. The caller must handle forced termination.
+   at NUnit.Engine.Drivers.NUnitNetCore31Driver.StopRun(Boolean force)
+   at NUnit.Engine.Runners.DirectTestRunner.StopRun(Boolean force)
+   --- End of inner exception stack trace ---
+   at NUnit.Engine.Runners.DirectTestRunner.StopRun(Boolean force)
+   at NUnit.Engine.Runners.DirectTestRunner.ForcedStop()
+   at NUnit.Engine.Runners.MasterTestRunner.StopRun(Boolean force)
+   at NUnit.VisualStudio.TestAdapter.NUnitEngine.NUnitEngineAdapter.<>c__DisplayClass32_0.<TryStop>b__0() in C:\repos\nunit\wt-adapter-640\src\NUnitTestAdapter\NUnitEngine\NUnitEngineAdapter.cs:line 192
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+--- End of stack trace from previous location ---
+   at System.Threading.ExecutionContext.RunFromThreadPoolDispatchLoop(Thread threadPoolThread, ExecutionContext executionContext, ContextCallback callback, Object state)
+   at System.Threading.Tasks.Task.ExecuteWithThreadLocal(Task& currentTaskSlot, Thread threadPoolThread)
+run complete, cancelled: True, results reported: 4 (Passed 4)
+
+== StopRepro
+tests started before Stop:   6
+tests started after Stop:    14
+fixture setups after Stop:   0
+fixture teardowns after Stop: 0
+run ended 15.2 s after Stop
+log:
+  15:03:35.907 start 1
+  15:03:35.909 start 2
+  15:03:37.915 end 2
+  15:03:37.916 end 1
+  15:03:37.922 start 3
+  15:03:37.923 start 4
+  15:03:39.931 end 4
+  15:03:39.933 end 3
+  15:03:39.934 start 5
+  15:03:39.934 start 6
+  15:03:40.928 STOP
+  15:03:41.935 end 5
+  15:03:41.936 start 7
+  15:03:41.951 end 6
+  15:03:41.952 start 8
+  15:03:43.941 end 7
+  15:03:43.942 start 9
+  15:03:43.955 end 8
+  15:03:43.956 start 10
+  15:03:45.956 end 9
+  15:03:45.957 start 11
+  15:03:45.972 end 10
+  15:03:45.973 start 12
+  15:03:47.961 end 11
+  15:03:47.962 start 13
+  15:03:47.976 end 12
+  15:03:47.977 start 14
+  15:03:49.970 end 13
+  15:03:49.973 start 15
+  15:03:49.986 end 14
+  15:03:49.987 start 16
+  15:03:51.979 end 15
+  15:03:51.980 start 17
+  15:03:51.994 end 16
+  15:03:51.995 start 18
+  15:03:53.997 end 17
+  15:03:53.998 end 18
+  15:03:53.999 start 19
+  15:03:53.999 start 20
+  15:03:56.011 end 19
+  15:03:56.012 end 20
+  15:03:56.132 run ended
+run complete, cancelled: True, results reported: 2 (Passed 2)
+
+== StopRepro.NoAttributes
+tests started before Stop:   3
+tests started after Stop:    0
+fixture setups after Stop:   0
+fixture teardowns after Stop: 1
+run ended 1.1 s after Stop
+log:
+  15:03:57.128 setup Fixture1
+  15:03:57.136 start Fixture1.1
+  15:03:59.146 end Fixture1.1
+  15:03:59.152 start Fixture1.2
+  15:04:01.159 end Fixture1.2
+  15:04:01.161 start Fixture1.3
+  15:04:02.138 STOP
+  15:04:03.174 end Fixture1.3
+  15:04:03.181 teardown Fixture1
+  15:04:03.277 run ended
+run complete, cancelled: True, results reported: 2 (Passed 2)
+
+== StopRepro.NonParallelizable
+tests started before Stop:   3
+tests started after Stop:    0
+fixture setups after Stop:   0
+fixture teardowns after Stop: 0
+run ended 1.1 s after Stop
+log:
+  15:04:04.318 start 1
+  15:04:06.322 end 1
+  15:04:06.329 start 2
+  15:04:08.333 end 2
+  15:04:08.334 start 3
+  15:04:09.323 STOP
+  15:04:10.347 end 3
+  15:04:10.452 run ended

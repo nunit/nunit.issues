@@ -1,0 +1,53 @@
+Project: StopRepro [Passed] (20)
+  Namespace: StopRepro [Passed] (20)
+    Class: SlowTests [Passed] (20)
+      Test Group: Slow [Passed] (20)
+        Slow(1) [Passed]
+        Slow(10) [Not Run]
+        Slow(11) [Not Run]
+        Slow(12) [Not Run]
+        Slow(13) [Not Run]
+        Slow(14) [Not Run]
+        Slow(15) [Not Run]
+        Slow(16) [Not Run]
+        Slow(17) [Not Run]
+        Slow(18) [Not Run]
+        Slow(19) [Not Run]
+        Slow(2) [Passed]
+        Slow(20) [Not Run]
+        Slow(3) [Passed]
+        Slow(4) [Passed]
+        Slow(5) [Not Run]
+        Slow(6) [Not Run]
+        Slow(7) [Not Run]
+        Slow(8) [Not Run]
+        Slow(9) [Not Run]
+Project: StopRepro.NoAttributes [Not Run] (20)
+  Namespace: StopRepro.NoAttributes [Not Run] (20)
+    Class: Fixture1 [Not Run] (4)
+      Test Group: Slow [Not Run] (4)
+        Slow(1) [Not Run]
+        Slow(2) [Not Run]
+        Slow(3) [Not Run]
+        Slow(4) [Not Run]
+    Class: Fixture2 [Not Run] (4)
+      Test Group: Slow [Not Run] (4)
+        Slow(1) [Not Run]
+        Slow(2) [Not Run]
+        Slow(3) [Not Run]
+        Slow(4) [Not Run]
+    Class: Fixture3 [Not Run] (4)
+      Test Group: Slow [Not Run] (4)
+        Slow(1) [Not Run]
+        Slow(2) [Not Run]
+        Slow(3) [Not Run]
+        Slow(4) [Not Run]
+    Class: Fixture4 [Not Run] (4)
+      Test Group: Slow [Not Run] (4)
+        Slow(1) [Not Run]
+        Slow(2) [Not Run]
+        Slow(3) [Not Run]
+        Slow(4) [Not Run]
+    Class: Fixture5 [Not Run] (4)
+      Test Group: Slow [Not Run] (4)
+Project: StopRepro.NonParallelizable [Not Run] (20)

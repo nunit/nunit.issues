@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net462</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+    <NUnitVersion Condition="'$(NUnitVersion)' == ''">5.1.0</NUnitVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="NUnit" Version="$(NUnitVersion)" />
+    <PackageReference Include="NUnit3TestAdapter" Version="6.4.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Lib\Lib.csproj" />
+  </ItemGroup>
+  <!-- Remove Lib.dll after the build, so that BrokenType cannot be loaded. -->
+  <Target Name="RemoveLib" AfterTargets="Build">
+    <Delete Files="$(OutDir)Lib.dll;$(OutDir)Lib.pdb" />
+  </Target>
+</Project>

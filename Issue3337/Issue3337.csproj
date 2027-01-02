@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net462</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
+    <IsPackable>false</IsPackable>
+    <EnableMSTestRunner>false</EnableMSTestRunner>
+    <NoWarn>$(NoWarn);MSTEST0037</NoWarn>
+    <MSTestVersion Condition="'$(MSTestVersion)' == ''">4.0.2</MSTestVersion>
+    <NUnitVersion Condition="'$(NUnitVersion)' == ''">5.1.0</NUnitVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageReference Include="MSTest" Version="$(MSTestVersion)" />
+    <PackageReference Include="NUnit" Version="$(NUnitVersion)" />
+  </ItemGroup>
+</Project>

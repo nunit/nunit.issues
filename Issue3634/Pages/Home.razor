@@ -1,0 +1,19 @@
+@page "/"
+
+<h1>Issue 3634, NUnit @typeof(NUnit.Framework.Assert).Assembly.GetName().Version</h1>
+<ul>
+    @foreach (var line in run.Lines)
+    {
+        <li>@line</li>
+    }
+</ul>
+
+@code {
+    private readonly TestRun run = new();
+
+    protected override void OnInitialized()
+    {
+        try { run.Run(); }
+        catch (Exception ex) { run.Lines.Add("Runner threw: " + ex); }
+    }
+}

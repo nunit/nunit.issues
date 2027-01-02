@@ -1,6 +1,7 @@
 @page "/"
+@inject NavigationManager Navigation
 
-<h1>Issue 3634, NUnit @typeof(NUnit.Framework.Assert).Assembly.GetName().Version</h1>
+<h1>Issue 3634, NUnit @typeof(NUnit.Framework.Assert).Assembly.GetName().Version, @(defaults ? "default settings" : "settings from the issue")</h1>
 <ul>
     @foreach (var line in run.Lines)
     {
@@ -10,10 +11,13 @@
 
 @code {
     private readonly TestRun run = new();
+    private bool defaults;
 
     protected override void OnInitialized()
     {
-        try { run.Run(); }
+        // Add ?defaults to the URL to run without any settings (issue 2922).
+        defaults = new Uri(Navigation.Uri).Query.Contains("defaults");
+        try { run.Run(defaults); }
         catch (Exception ex) { run.Lines.Add("Runner threw: " + ex); }
     }
 }

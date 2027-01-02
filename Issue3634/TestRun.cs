@@ -5,15 +5,16 @@ using NUnit.Framework.Internal;
 
 namespace Issue3634;
 
-// Runs the tests in this assembly with the settings from the issue and collects one line per test case.
+// Runs the tests in this assembly and collects one line per test case.
+// Uses the settings from the issue, or no settings at all when defaults is true (issue 2922).
 public sealed class TestRun : ITestListener
 {
     public List<string> Lines { get; } = [];
 
-    public void Run()
+    public void Run(bool defaults)
     {
         var runner = new NUnitTestAssemblyRunner(new DefaultTestAssemblyBuilder());
-        var settings = new Dictionary<string, object>
+        var settings = defaults ? new Dictionary<string, object>() : new Dictionary<string, object>
         {
             [FrameworkPackageSettings.NumberOfTestWorkers] = 0,
             [FrameworkPackageSettings.SynchronousEvents] = true,
